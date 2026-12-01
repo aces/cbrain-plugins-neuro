@@ -1,30 +1,86 @@
-v6.3.0 -#- 2023-01-26 14:23:19 -0500 -#- CBRAIN Team -#- __cbrain-plugins-neuro_TAG__
-360993c6eb23c42f109ef2ebd2b8f38b446a125c -#- 2023-01-24 14:34:53 -0500 -#- Natacha Beck -#- __cbrain-plugins-neuro_HEAD__
+v8.0.0 -#- 2026-12-01 16:10:18 -0500 -#- CBRAIN Team -#- __cbrain-plugins-neuro_TAG__
+d4fc049e6c18f2ad318f52fbf5fe87f97b307c2c -#- 2026-12-01 16:10:01 -0500 -#- Pierre Rioux -#- __cbrain-plugins-neuro_HEAD__
+978bbb0d5e0f39b32d6bda959a835a77787f8c05 -#- 2026-02-03 13:30:24 -0500 -#- Pierre Rioux -#- .github/workflows/scripts/validate_all_descriptors.sh
+8e9815ca348cbac4a668ee479a339a8686a18976 -#- 2026-02-03 13:36:04 -0500 -#- Pierre Rioux -#- .github/workflows/validate_descriptors.yaml
 f3d83a34bfdc5b5ce84870de7fe331765a1d012e -#- 2016-07-13 09:49:19 -0400 -#- natacha-beck -#- README.md
 d50c15211d849d8ae45601c02bb20880df1364e9 -#- 2017-05-16 15:12:19 -0400 -#- Natacha Beck -#- bin/fsl_sub
 1a078d78a805f37420c5d28ef616c43bc0bfc70d -#- 2021-06-14 15:18:28 -0400 -#- Pierre Rioux -#- bin/mk_fake_bids
-46f873c3dfa46c817b3de68d8260959c82022f78 -#- 2021-11-25 11:42:22 -0500 -#- Natacha Beck -#- boutiques_descriptors/Melodic_fsl.json
-2a95c1137091c4145506e74f4a11066801472b15 -#- 2022-09-06 17:36:25 -0400 -#- Pierre Rioux -#- boutiques_descriptors/acapulco.json
-49fab2896f80237048f04611ca67772922c204ec -#- 2022-10-24 12:09:21 -0400 -#- Natacha Beck -#- boutiques_descriptors/bigbrainwarp-august-2022.json
-b73880e8ddb66cb95043b25adc949adcdbee30e2 -#- 2022-01-31 18:55:31 -0500 -#- Natacha Beck -#- boutiques_descriptors/cbellum.json
-73aaf80ee5a2c5fc083def243145a0ec2f6f6bfa -#- 2022-12-02 11:50:47 -0500 -#- Darius Valevicius -#- boutiques_descriptors/explore-asl.json
-7368293f7ba97c9a4bff174fb920c888044dac02 -#- 2022-09-13 17:09:52 -0400 -#- Pierre Rioux -#- boutiques_descriptors/fmriprep_bids_subject_21_0_0.json
-f82ddcf369a8aee234701570475a2beea257b1ae -#- 2022-12-07 12:54:52 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fmriprep_bids_subject_22_0_2.json
-7368293f7ba97c9a4bff174fb920c888044dac02 -#- 2022-09-13 17:09:52 -0400 -#- Pierre Rioux -#- boutiques_descriptors/freesurfer_recon_all_7_1_1.json
-dc3df255ddf564c5074be206372a68d29b21e2e3 -#- 2022-12-14 16:50:17 -0500 -#- Pierre Rioux -#- boutiques_descriptors/freesurfer_recon_all_7_2_0.json
-f7abf7015ca93295157c40727f9e5d7875ceda11 -#- 2022-07-29 15:06:06 -0400 -#- Ali Khan -#- boutiques_descriptors/hippunfold_1_0_0.json
-f7abf7015ca93295157c40727f9e5d7875ceda11 -#- 2022-07-29 15:06:06 -0400 -#- Ali Khan -#- boutiques_descriptors/hippunfold_1_1_0.json
-6c224945290a3d27ae9bc3ec78a16dbe53c23b07 -#- 2022-12-19 13:15:34 -0500 -#- Pierre Rioux -#- boutiques_descriptors/hippunfold_1_2_0.json
-73aaf80ee5a2c5fc083def243145a0ec2f6f6bfa -#- 2022-12-02 11:50:47 -0500 -#- Darius Valevicius -#- boutiques_descriptors/oxford_asl.json
-73aaf80ee5a2c5fc083def243145a0ec2f6f6bfa -#- 2022-12-02 11:50:47 -0500 -#- Darius Valevicius -#- boutiques_descriptors/physio_cbrain.json
-0a90979f353b7b5d9c6c6201d3cbbc623795113f -#- 2021-02-26 10:56:58 -0500 -#- Pierre Rioux -#- cbrain_file_revisions.csv
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/FSL_bet_pipeline_v6.0.1.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/ICA-AROMA.json
+b14f5ceeb695a0aa595316a18322eb61368ea529 -#- 2023-06-08 16:30:51 -0400 -#- Natacha Beck -#- boutiques_descriptors/MCFLIRT-BIDS_Subject.json
+631acdedaa591e5124e75cce9d2580fb023322d2 -#- 2023-04-27 13:45:10 -0400 -#- Darius Valevicius -#- boutiques_descriptors/Melodic_fsl.json
+22050401828a6005c5afd6daab7d6db2684f9944 -#- 2024-11-20 15:19:11 -0500 -#- Pierre Rioux -#- boutiques_descriptors/XCP-D-BIDS_0_8_1.json
+516aadfe97b8a2870276ee2ee3ec03a01314ce37 -#- 2026-01-22 13:21:37 -0500 -#- Serge -#- boutiques_descriptors/acapulco.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/appianpet.json
+f1114fb5bc23ebf6836676f27325c44fe197ff3a -#- 2025-10-27 09:48:29 -0400 -#- Pierre Rioux -#- boutiques_descriptors/bigbrainwarp-august-2022-hemis.json
+f1114fb5bc23ebf6836676f27325c44fe197ff3a -#- 2025-10-27 09:48:29 -0400 -#- Pierre Rioux -#- boutiques_descriptors/bigbrainwarp-august-2022-vol.json
+046b1a08c01544ea1e31bb67df98c8a6d3f4a4dc -#- 2024-09-09 13:26:17 -0400 -#- Pierre Rioux -#- boutiques_descriptors/bigbrainwarp-august-2022.json
+d0ac4dbf3de890f48c853dbf4449ea236330e854 -#- 2023-05-01 17:51:44 -0400 -#- Natacha Beck -#- boutiques_descriptors/brats_1_8_1.json
+d0ac4dbf3de890f48c853dbf4449ea236330e854 -#- 2023-05-01 17:51:44 -0400 -#- Natacha Beck -#- boutiques_descriptors/brats_1_9_0.json
+516aadfe97b8a2870276ee2ee3ec03a01314ce37 -#- 2026-01-22 13:21:37 -0500 -#- Serge -#- boutiques_descriptors/cbellum.json
+f9351204b873d6218524ac46813a5e767824fa19 -#- 2025-05-21 04:15:11 -0400 -#- Natacha Beck -#- boutiques_descriptors/celldetection_0_4_9.json
+bfc993c947f94b0768810668285faaeb7c0d3695 -#- 2026-02-03 13:33:24 -0500 -#- Pierre Rioux -#- boutiques_descriptors/civet_rerun.json
+913cb1bdbe28ba4eff9091f355cb5dacfa573b69 -#- 2025-01-27 14:36:11 -0500 -#- Serge -#- boutiques_descriptors/dcm2bids_3_2.json
+a4d071c3a716c5c80c613bc888db9f10edd77683 -#- 2025-10-26 18:42:09 -0400 -#- Pierre Rioux -#- boutiques_descriptors/deepprep_24_1_2.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/deform_sim.json
+50659e72a7f87e944cc9ae086d639f048be459c9 -#- 2026-10-15 12:16:32 -0400 -#- Pierre Rioux -#- boutiques_descriptors/designer_mrconvert_tmi_wrapper.json
+7079acf5af6bb1579803cdb3f9dbc50014422967 -#- 2026-10-20 14:59:24 -0400 -#- Pierre Rioux -#- boutiques_descriptors/explore-asl.json
+db65584c83be9cbbaee9f292902a010aa5c09656 -#- 2025-12-11 16:58:06 -0500 -#- MontrealSergiy -#- boutiques_descriptors/fastsurfer_cpu_2_4_2.json
+1adb5620aeb830f766f1606a909b3da8fe639699 -#- 2025-12-12 18:05:25 -0500 -#- MontrealSergiy -#- boutiques_descriptors/fastsurfer_cuda_2_4_2.json
+fe7ce6a8da6851729833235bfb194be398679bbb -#- 2024-06-26 11:00:10 -0400 -#- Pierre Rioux -#- boutiques_descriptors/fmriprep_bids_subject_21_0_0.json
+fe7ce6a8da6851729833235bfb194be398679bbb -#- 2024-06-26 11:00:10 -0400 -#- Pierre Rioux -#- boutiques_descriptors/fmriprep_bids_subject_22_0_2.json
+3a70ed104e240444e73e78325760629f24307781 -#- 2025-11-07 12:25:08 -0500 -#- natacha-beck -#- boutiques_descriptors/fmriprep_bids_subject_22_1_1.json
+3a70ed104e240444e73e78325760629f24307781 -#- 2025-11-07 12:25:08 -0500 -#- natacha-beck -#- boutiques_descriptors/fmriprep_bids_subject_23_0_2.json
+849fe4c8515d067418cbafc8d5a2dd18ad2a7dcc -#- 2026-01-19 16:36:41 -0500 -#- Serge -#- boutiques_descriptors/fmriprep_bids_subject_25_1_4.json
+87746e99e8f6b04158eff21ed20c18764652e750 -#- 2026-01-21 11:03:48 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fmriprep_bids_subject_25_2_3.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fmriprep_single_subject_20_1_3.json
+db98925e27bafe807122e7db70afcb1908074c28 -#- 2025-12-28 18:31:09 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fmriprep_single_subject_20_2_0.json
+db98925e27bafe807122e7db70afcb1908074c28 -#- 2025-12-28 18:31:09 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fmriprep_single_subject_21_0_0.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/freesurfer_7_1_1.json
+db98925e27bafe807122e7db70afcb1908074c28 -#- 2025-12-28 18:31:09 -0500 -#- Pierre Rioux -#- boutiques_descriptors/freesurfer_7_2_0.json
+36b2eda2d6df661be3bacc23ab3849d24461427e -#- 2026-03-03 22:01:41 +0100 -#- Natacha Beck -#- boutiques_descriptors/freesurfer_mideface_7_4_1.json
+455eeb9a54a2f7fda97e548d2bd84789bae29b52 -#- 2025-11-12 13:22:13 -0500 -#- Serge -#- boutiques_descriptors/freesurfer_mris_convert_7_4_1.json
+52c95816ec671329597d5445a71d767f8a286978 -#- 2025-04-05 10:28:07 -0400 -#- Pierre Rioux -#- boutiques_descriptors/freesurfer_recon_all_7_1_1.json
+d16c181d419c0ecbe33aedeb884e0c2a7f62362c -#- 2025-04-05 10:28:49 -0400 -#- Pierre Rioux -#- boutiques_descriptors/freesurfer_recon_all_7_2_0.json
+a80167af391fad569b40bfdb7a7180f58183d85b -#- 2025-04-05 10:29:19 -0400 -#- Pierre Rioux -#- boutiques_descriptors/freesurfer_recon_all_7_3_2.json
+97fe53069c020cd16aae77daf145569c6f37fb85 -#- 2025-04-05 10:29:48 -0400 -#- Pierre Rioux -#- boutiques_descriptors/freesurfer_recon_all_7_4_1.json
+efc47ae5cc11dc29ef29181ac36419b9381ab188 -#- 2026-01-08 14:54:50 -0500 -#- Pierre Rioux -#- boutiques_descriptors/freesurfer_recon_all_8_1_0.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_anat.json
+db98925e27bafe807122e7db70afcb1908074c28 -#- 2025-12-28 18:31:09 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_anat_5_0_9.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_bet.json
+db98925e27bafe807122e7db70afcb1908074c28 -#- 2025-12-28 18:31:09 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_bet_5_0_9.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_fast.json
+db98925e27bafe807122e7db70afcb1908074c28 -#- 2025-12-28 18:31:09 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_fast_5.0.9.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_first.json
+65d27a2516025476953d433e76ebf0990416ace4 -#- 2026-06-16 14:10:03 -0400 -#- Pierre Rioux -#- boutiques_descriptors/fsl_first_5.0.9.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_probtrackx2.json
+db98925e27bafe807122e7db70afcb1908074c28 -#- 2025-12-28 18:31:09 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_probtrackx2_5_0_9.json
+db98925e27bafe807122e7db70afcb1908074c28 -#- 2025-12-28 18:31:09 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_stats_5_0_0.json
+db98925e27bafe807122e7db70afcb1908074c28 -#- 2025-12-28 18:31:09 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_stats_5_0_9.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/fsl_sub.json
+c8c836e4146016d95fe5a92eaebe449725cedea6 -#- 2026-08-11 09:39:52 -0400 -#- Pierre Rioux -#- boutiques_descriptors/hippunfold_1_0_0.json
+c8c836e4146016d95fe5a92eaebe449725cedea6 -#- 2026-08-11 09:39:52 -0400 -#- Pierre Rioux -#- boutiques_descriptors/hippunfold_1_1_0.json
+c8c836e4146016d95fe5a92eaebe449725cedea6 -#- 2026-08-11 09:39:52 -0400 -#- Pierre Rioux -#- boutiques_descriptors/hippunfold_1_2_0.json
+c8c836e4146016d95fe5a92eaebe449725cedea6 -#- 2026-08-11 09:39:52 -0400 -#- Pierre Rioux -#- boutiques_descriptors/hippunfold_1_3_2.json
+b14f5ceeb695a0aa595316a18322eb61368ea529 -#- 2023-06-08 16:30:51 -0400 -#- Natacha Beck -#- boutiques_descriptors/mcflirt.json
+7ec886bb034c430cff81dd7a985c9d537d88c180 -#- 2026-10-05 10:04:20 -0400 -#- Pierre Rioux -#- boutiques_descriptors/megqc_0_7_8.json
+297b6af68d92f5d226ce4b764c813d7219f4f360 -#- 2026-11-14 15:44:18 -0500 -#- Pierre Rioux -#- boutiques_descriptors/megqc_1_1_2.json
+516aadfe97b8a2870276ee2ee3ec03a01314ce37 -#- 2026-01-22 13:21:37 -0500 -#- Serge -#- boutiques_descriptors/micapipe_0_2_2.json
+fe296ab6c07356517529f0ec1e7404ae2b456603 -#- 2026-01-25 18:04:43 -0500 -#- Pierre Rioux -#- boutiques_descriptors/micapipe_0_2_3.json
+1302ec645b6831fb1274a9d866803cd8c61c7105 -#- 2025-12-28 13:52:32 -0500 -#- Pierre Rioux -#- boutiques_descriptors/mincbet_2_1_0.json
+1302ec645b6831fb1274a9d866803cd8c61c7105 -#- 2025-12-28 13:52:32 -0500 -#- Pierre Rioux -#- boutiques_descriptors/mincbet_2_1_1.json
+ccef21d5926d63a6d9af58080f30cfe329e40f4a -#- 2026-02-05 19:39:14 +0100 -#- Natacha Beck -#- boutiques_descriptors/mpn_freesurfer_mideface.json
+ac0727cf48d3d1c99ea5bd08e276c6247cb1580a -#- 2025-12-28 12:47:45 -0500 -#- Pierre Rioux -#- boutiques_descriptors/oxford_asl_bidssubject.json
+f30de9b1732af6de4b98739b98a34a28728a725b -#- 2025-12-28 12:50:24 -0500 -#- Pierre Rioux -#- boutiques_descriptors/oxford_asl_direct.json
+ebc67d5a509fb57f5b28565b71ff0e2280af4c00 -#- 2023-04-28 14:17:44 -0400 -#- Pierre Rioux -#- boutiques_descriptors/physio_cbrain.json
+b96f29f116e70521dc3ad610ceee823b6b43981d -#- 2023-01-26 17:28:55 -0500 -#- Pierre Rioux -#- cbrain_file_revisions.csv
 e3c31f9d63bde5b8239550878e972659a48b0207 -#- 2019-02-13 19:06:46 -0500 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/bids_app_descriptors/README.txt
 bb1aea4910bede4c5737bab78bb4768f172c8221 -#- 2022-02-17 09:45:30 -0500 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/bourreau/bids_app_handler.rb
 c2c322dac947c23db838d72cc0549a5fca8ba7e6 -#- 2019-07-10 17:01:14 -0400 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/common/bids_app_handler.rb
-5e28be1738ba5f9f00ad705bfb8fcef450745508 -#- 2019-09-10 15:20:33 -0400 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/portal/bids_app_handler.rb
+780b2722e4a5f063ef2d4c497d6b00badb9001f7 -#- 2025-05-26 13:31:56 -0400 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/portal/bids_app_handler.rb
 8d4b2170db7643173051b4525db60fb8a378e531 -#- 2019-12-09 14:28:03 -0500 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/views/_show_params.html.erb
 c2c322dac947c23db838d72cc0549a5fca8ba7e6 -#- 2019-07-10 17:01:14 -0400 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/views/_task_params.html.erb
-43b3ee79779f54cb2d3d23daccbfffd8a13091cf -#- 2019-03-19 16:24:39 -0400 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/views/_task_params_0_pipeline.html.erb
+780b2722e4a5f063ef2d4c497d6b00badb9001f7 -#- 2025-05-26 13:31:56 -0400 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/views/_task_params_0_pipeline.html.erb
 402fd19cd3e7a28a75768e9c3a479edf3034f2dd -#- 2019-03-05 17:39:46 -0500 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/views/_task_params_1_sessions.html.erb
 5e28be1738ba5f9f00ad705bfb8fcef450745508 -#- 2019-09-10 15:20:33 -0400 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/views/_task_params_2_participants.html.erb
 43b3ee79779f54cb2d3d23daccbfffd8a13091cf -#- 2019-03-19 16:24:39 -0400 -#- Pierre Rioux -#- cbrain_task/bids_app_handler/views/_task_params_output_renaming.html.erb
@@ -36,7 +92,7 @@ bfe759a457ec6a4023eccf71a8b24c592f5aa686 -#- 2018-11-21 16:18:59 -0500 -#- Pierr
 bfe759a457ec6a4023eccf71a8b24c592f5aa686 -#- 2018-11-21 16:18:59 -0500 -#- Pierre Rioux -#- cbrain_task/bids_example/views/_task_params.html.erb
 2a95c1137091c4145506e74f4a11066801472b15 -#- 2022-09-06 17:36:25 -0400 -#- Pierre Rioux -#- cbrain_task/civet/bourreau/civet.rb
 63d70600731f3028b3fd930f33ccc9918bda6ee8 -#- 2017-01-23 16:09:36 -0500 -#- Natacha Beck -#- cbrain_task/civet/common/civet.rb
-020d5fad124d08db9a6b75276b5826a22f705808 -#- 2022-01-24 16:25:32 -0500 -#- Natacha Beck -#- cbrain_task/civet/portal/civet.rb
+edcf0eeda84761b76f0860f2ad1a4335d0434f95 -#- 2025-01-13 17:29:53 -0500 -#- MontrealSergiy -#- cbrain_task/civet/portal/civet.rb
 8afaf51e22b1f413bf847e367cb0d734c7a5714d -#- 2022-07-20 15:37:29 -0400 -#- Natacha Beck -#- cbrain_task/civet/views/_civet_file_from_col.html.erb
 8afaf51e22b1f413bf847e367cb0d734c7a5714d -#- 2022-07-20 15:37:29 -0400 -#- Natacha Beck -#- cbrain_task/civet/views/_civet_file_from_list.html.erb
 b20da6ac77a5eb4805a80d9e74cb2700acbff75f -#- 2016-06-02 20:25:12 -0400 -#- Pierre Rioux -#- cbrain_task/civet/views/_deprecated_warning.html.erb
@@ -61,11 +117,11 @@ c8cd7ac188c712e14f3394a5debeab681c931849 -#- 2019-04-16 11:58:22 -0400 -#- Pierr
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/civet_combiner/views/public/edit_params_help.html
 360993c6eb23c42f109ef2ebd2b8f38b446a125c -#- 2023-01-24 14:34:53 -0500 -#- Natacha Beck -#- cbrain_task/civet_macaque/bourreau/civet_macaque.rb
 da8d7153b4740fa6b573f92c04b8582b3d755a2f -#- 2021-03-19 11:29:27 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/common/civet_macaque.rb
-c8a95c121833dbd30e7c41466c6bca3c867a0f1f -#- 2022-08-09 11:40:10 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/portal/civet_macaque.rb
+edcf0eeda84761b76f0860f2ad1a4335d0434f95 -#- 2025-01-13 17:29:53 -0500 -#- MontrealSergiy -#- cbrain_task/civet_macaque/portal/civet_macaque.rb
 8afaf51e22b1f413bf847e367cb0d734c7a5714d -#- 2022-07-20 15:37:29 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/views/_civet_macaque_file_from_col.html.erb
 079d885a362ef4f89668085dffb0b7ad1ed71948 -#- 2022-08-12 09:13:35 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/views/_civet_macaque_file_from_list.html.erb
 c8a95c121833dbd30e7c41466c6bca3c867a0f1f -#- 2022-08-09 11:40:10 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/views/_show_params.html.erb
-c8a95c121833dbd30e7c41466c6bca3c867a0f1f -#- 2022-08-09 11:40:10 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/views/_task_params.html.erb
+9572d45d63eea8be749cf2c8fd529baeaf2297c8 -#- 2025-06-26 09:41:56 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/views/_task_params.html.erb
 da8d7153b4740fa6b573f92c04b8582b3d755a2f -#- 2021-03-19 11:29:27 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/views/public/civet_info/civet_flowchart.png
 da8d7153b4740fa6b573f92c04b8582b3d755a2f -#- 2021-03-19 11:29:27 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/views/public/civet_info/cortical_thick_blurring.png
 da8d7153b4740fa6b573f92c04b8582b3d755a2f -#- 2021-03-19 11:29:27 -0400 -#- Natacha Beck -#- cbrain_task/civet_macaque/views/public/civet_info/cortical_thick_vertex.png
@@ -84,12 +140,12 @@ b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierr
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/civet_qc/views/_task_params.html.erb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/civet_qc/views/public/edit_params_help.html
 c9956fb071be7dc79f55a2f4de44187c2449da7a -#- 2015-04-20 16:18:08 -0400 -#- Natacha Beck -#- cbrain_task/dcm2mnc/bourreau/dcm2mnc.rb
-ec1bbb8a1cba3f3a656b1ec04bded0371aa307ec -#- 2016-01-29 17:00:55 -0500 -#- Remi Bernard -#- cbrain_task/dcm2mnc/portal/dcm2mnc.rb
+edcf0eeda84761b76f0860f2ad1a4335d0434f95 -#- 2025-01-13 17:29:53 -0500 -#- MontrealSergiy -#- cbrain_task/dcm2mnc/portal/dcm2mnc.rb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/dcm2mnc/views/_show_params.html.erb
 2eda6840ab8e322909ae5716455386c223558e7b -#- 2015-04-20 16:40:29 -0400 -#- Pierre Rioux -#- cbrain_task/dcm2mnc/views/_task_params.html.erb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/dcm2mnc/views/public/edit_params_help.html
 c9956fb071be7dc79f55a2f4de44187c2449da7a -#- 2015-04-20 16:18:08 -0400 -#- Natacha Beck -#- cbrain_task/dcm2nii/bourreau/dcm2nii.rb
-ec1bbb8a1cba3f3a656b1ec04bded0371aa307ec -#- 2016-01-29 17:00:55 -0500 -#- Remi Bernard -#- cbrain_task/dcm2nii/portal/dcm2nii.rb
+edcf0eeda84761b76f0860f2ad1a4335d0434f95 -#- 2025-01-13 17:29:53 -0500 -#- MontrealSergiy -#- cbrain_task/dcm2nii/portal/dcm2nii.rb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/dcm2nii/views/_show_params.html.erb
 2eda6840ab8e322909ae5716455386c223558e7b -#- 2015-04-20 16:40:29 -0400 -#- Pierre Rioux -#- cbrain_task/dcm2nii/views/_task_params.html.erb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/dcm2nii/views/public/edit_params_help.html
@@ -112,7 +168,7 @@ e29a7b58a517181a35cd56d2f4670d25bdebd015 -#- 2015-01-13 14:30:01 -0500 -#- Pierr
 e29a7b58a517181a35cd56d2f4670d25bdebd015 -#- 2015-01-13 14:30:01 -0500 -#- Pierre Rioux -#- cbrain_task/fsl_flirt/views/public/edit_params_help.html
 93a5b49b536356221b6ad9620bc2416ad0cf5ee5 -#- 2016-09-08 11:07:24 -0400 -#- Pierre Rioux -#- cbrain_task/fsl_melodic/bourreau/fsl_melodic.rb
 e29a7b58a517181a35cd56d2f4670d25bdebd015 -#- 2015-01-13 14:30:01 -0500 -#- Pierre Rioux -#- cbrain_task/fsl_melodic/common/fsl_melodic.rb
-bf74050c35671cc0a041eb4f3eb58570a67fd381 -#- 2017-12-05 12:55:37 -0500 -#- Natacha Beck -#- cbrain_task/fsl_melodic/portal/fsl_melodic.rb
+7079acf5af6bb1579803cdb3f9dbc50014422967 -#- 2026-10-20 14:59:24 -0400 -#- Pierre Rioux -#- cbrain_task/fsl_melodic/portal/fsl_melodic.rb
 518a720a4e7d40c2646a9d839c18e7e0f51b3f22 -#- 2016-02-23 14:03:01 -0500 -#- Tristan Glatard -#- cbrain_task/fsl_melodic/views/_show_params.html.erb
 d5c6e958ff02fe89b114a595cd660ac1caeb0f24 -#- 2016-02-09 14:17:48 -0500 -#- Tristan Glatard -#- cbrain_task/fsl_melodic/views/_task_params.html.erb
 4fa2e848e99e8fb3084c4ac2071ebad65570b129 -#- 2015-04-20 16:44:35 -0400 -#- Natacha Beck -#- cbrain_task/fsl_probtrackx/bourreau/fsl_probtrackx.rb
@@ -123,7 +179,7 @@ e29a7b58a517181a35cd56d2f4670d25bdebd015 -#- 2015-01-13 14:30:01 -0500 -#- Pierr
 e29a7b58a517181a35cd56d2f4670d25bdebd015 -#- 2015-01-13 14:30:01 -0500 -#- Pierre Rioux -#- cbrain_task/fsl_probtrackx/views/public/edit_params_help.html
 f8a18f08d3b14b1b9b544dbb148908f1d23c5f0c -#- 2017-08-31 13:50:50 -0400 -#- Natacha Beck -#- cbrain_task/fsl_randomise/bourreau/fsl_randomise.rb
 874bec2cf705dcd30da8454742ffcd3862f59b5a -#- 2015-05-29 16:19:04 -0400 -#- Natacha Beck -#- cbrain_task/fsl_randomise/common/fsl_randomise.rb
-14f52fed9f66529775f41f163ac865034267c643 -#- 2017-11-20 13:38:13 -0500 -#- Natacha Beck -#- cbrain_task/fsl_randomise/portal/fsl_randomise.rb
+edcf0eeda84761b76f0860f2ad1a4335d0434f95 -#- 2025-01-13 17:29:53 -0500 -#- MontrealSergiy -#- cbrain_task/fsl_randomise/portal/fsl_randomise.rb
 874bec2cf705dcd30da8454742ffcd3862f59b5a -#- 2015-05-29 16:19:04 -0400 -#- Natacha Beck -#- cbrain_task/fsl_randomise/views/_show_params.html.erb
 ac14ad119e2bb162673d34166d8474ea1fdde2ef -#- 2017-04-07 15:11:05 -0400 -#- Natacha Beck -#- cbrain_task/fsl_randomise/views/_task_params.html.erb
 ac14ad119e2bb162673d34166d8474ea1fdde2ef -#- 2017-04-07 15:11:05 -0400 -#- Natacha Beck -#- cbrain_task/fsl_randomise/views/public/edit_params_help.html
@@ -148,69 +204,77 @@ ec1bbb8a1cba3f3a656b1ec04bded0371aa307ec -#- 2016-01-29 17:00:55 -0500 -#- Remi 
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/nu_correct/views/_show_params.html.erb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/nu_correct/views/_task_params.html.erb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- cbrain_task/nu_correct/views/public/edit_params_help.html
-4d6ecf49ba3feff546af43d8f6ba86404d5afbce -#- 2019-12-09 15:40:50 -0500 -#- Pierre Rioux -#- cbrain_task/recon_all/bourreau/recon_all.rb
+493df75819d3550f55be6763a4472a29bb0d37bf -#- 2026-01-19 11:48:53 -0500 -#- MontrealSergiy -#- cbrain_task/recon_all/bourreau/recon_all.rb
 d265fcbcd67c3a09c19878f7f39a62a1034208b1 -#- 2017-11-20 13:44:23 -0500 -#- Natacha Beck -#- cbrain_task/recon_all/common/recon_all.rb
 0c1954fa9a06e558eb892ba8f3e2b3e5e819cc25 -#- 2019-10-15 12:57:44 -0400 -#- Pierre Rioux -#- cbrain_task/recon_all/portal/recon_all.rb
 c1d122128ef4a048312075dca904f2c424c8d159 -#- 2018-10-15 10:37:35 -0400 -#- Pierre Rioux -#- cbrain_task/recon_all/views/_show_params.html.erb
 8d4b2170db7643173051b4525db60fb8a378e531 -#- 2019-12-09 14:28:03 -0500 -#- Pierre Rioux -#- cbrain_task/recon_all/views/_task_params.html.erb
 42f3d9f916fde6c88653093fcfc3b6da93cbf8c1 -#- 2017-07-14 23:32:13 -0400 -#- Natacha Beck -#- cbrain_task/recon_all/views/public/edit_params_help.html
-483a6cb8651300d5bb14074e5e1a18eb524570df -#- 2018-08-31 14:28:18 -0400 -#- Natacha Beck -#- cbrain_task/recon_all_longi/bourreau/recon_all_longi.rb
+833a36b756752c92802f38954261e744e710539d -#- 2026-01-19 12:06:39 -0500 -#- MontrealSergiy -#- cbrain_task/recon_all_longi/bourreau/recon_all_longi.rb
 f5f7e4191438cfe71891734e4e56b10e91fe8e23 -#- 2015-01-13 14:18:10 -0500 -#- Pierre Rioux -#- cbrain_task/recon_all_longi/common/recon_all_longi.rb
 164b22431030b674f944e3852651ce41c40399e4 -#- 2022-07-05 11:26:30 -0400 -#- Pierre Rioux -#- cbrain_task/recon_all_longi/portal/recon_all_longi.rb
 f5f7e4191438cfe71891734e4e56b10e91fe8e23 -#- 2015-01-13 14:18:10 -0500 -#- Pierre Rioux -#- cbrain_task/recon_all_longi/views/_show_params.html.erb
 f5f7e4191438cfe71891734e4e56b10e91fe8e23 -#- 2015-01-13 14:18:10 -0500 -#- Pierre Rioux -#- cbrain_task/recon_all_longi/views/_task_params.html.erb
 f5f7e4191438cfe71891734e4e56b10e91fe8e23 -#- 2015-01-13 14:18:10 -0500 -#- Pierre Rioux -#- cbrain_task/recon_all_longi/views/public/edit_params_help.html
-8ac6c6a9415adf4fc74549d3cc8162382d93c517 -#- 2019-07-03 10:47:58 -0400 -#- Shawn Brown -#- cbrain_task_descriptors/FSL_bet_pipeline_v6.0.1.json
-1228d1388781e6d6d43541e6672c0a2e4a86bd68 -#- 2022-10-31 15:09:05 -0400 -#- Pierre Rioux -#- cbrain_task_descriptors/ICA-AROMA.json
-734ae936925e31442b020491221c365bbec52674 -#- 2022-03-07 10:03:10 -0500 -#- Natacha Beck -#- cbrain_task_descriptors/appianpet.json
-004067a7e08ed3dacf607f2e7ce434931e5dc0e4 -#- 2021-02-08 09:45:51 -0500 -#- Pierre Rioux -#- cbrain_task_descriptors/civet_rerun.json
-6492f8e4189eeca28335f956acbad03962a159ad -#- 2021-06-11 15:47:07 -0400 -#- Serge -#- cbrain_task_descriptors/deform_sim.json
-a4cf09272d2ecf04f899aad1f0699085bd9c63ca -#- 2022-01-21 13:26:11 -0500 -#- Pierre Rioux -#- cbrain_task_descriptors/fmriprep_single_subject_20_1_3.json
-7368293f7ba97c9a4bff174fb920c888044dac02 -#- 2022-09-13 17:09:52 -0400 -#- Pierre Rioux -#- cbrain_task_descriptors/freesurfer_7_1_1.json
-1228d1388781e6d6d43541e6672c0a2e4a86bd68 -#- 2022-10-31 15:09:05 -0400 -#- Pierre Rioux -#- cbrain_task_descriptors/fsl_anat.json
-1228d1388781e6d6d43541e6672c0a2e4a86bd68 -#- 2022-10-31 15:09:05 -0400 -#- Pierre Rioux -#- cbrain_task_descriptors/fsl_bet.json
-1228d1388781e6d6d43541e6672c0a2e4a86bd68 -#- 2022-10-31 15:09:05 -0400 -#- Pierre Rioux -#- cbrain_task_descriptors/fsl_fast.json
-1228d1388781e6d6d43541e6672c0a2e4a86bd68 -#- 2022-10-31 15:09:05 -0400 -#- Pierre Rioux -#- cbrain_task_descriptors/fsl_first.json
-1228d1388781e6d6d43541e6672c0a2e4a86bd68 -#- 2022-10-31 15:09:05 -0400 -#- Pierre Rioux -#- cbrain_task_descriptors/fsl_probtrackx2.json
-6102e514646ebb2c8659e8157b04d428a920e9a8 -#- 2021-01-27 10:29:31 -0500 -#- Natacha Beck -#- cbrain_task_descriptors/fsl_stats.json
-982d035a8acee39ac672c3b11bab54a8fe2cd8fc -#- 2018-08-19 23:09:18 -0400 -#- Natacha Beck -#- cbrain_task_descriptors/fsl_sub.json
-e572b62dce793de7a6aff09e8610ccbff020d8a5 -#- 2017-09-15 16:35:57 -0400 -#- Natacha Beck -#- cbrain_task_descriptors/mincbet.json
-f63da7a9806a43ea8a779600a37bf3d94689124f -#- 2021-09-01 17:13:33 -0400 -#- Serge -#- cbrain_task_descriptors/oxford_asl.json
-6a992aa4351c56cbb590b2b18c310bffccbaaff5 -#- 2022-10-04 17:21:56 -0400 -#- Pierre Rioux -#- lib/boutiques_bids_single_subject_maker.rb
-ccb2fd8529099366c9cc3a905ef5e52c7a77f457 -#- 2023-01-17 15:44:46 -0500 -#- Natacha Beck -#- lib/boutiques_bids_subject_subsetter.rb
-9d10ecdf709b91287b94e3febaeccd9e46e5358e -#- 2022-02-08 12:16:00 -0500 -#- Pierre Rioux -#- lib/boutiques_freesurfer_license_finder.rb
-248d536da7ee07611de66c45df60985fd7bd68a9 -#- 2022-05-25 11:34:40 -0400 -#- Pierre Rioux -#- lib/datalad_data_provider.rb
-cc75ae1812a066effaebdf67132abe496ace2685 -#- 2020-11-13 13:57:46 -0500 -#- Pierre Rioux -#- lib/datalad_repository.rb
+453e84de2342be7911f53bef2c9fb0a81e2ad690 -#- 2025-12-09 16:50:38 -0500 -#- Natacha Beck -#- container_mnt/designer_mrconvert_tmi_dtiqc_wrapper.py
+36be8ba9c6f7ee0a8236ff4835ecd7b5dc419e85 -#- 2025-12-12 10:30:00 -0500 -#- Natacha Beck -#- container_mnt/dtiQC.sh
+ccef21d5926d63a6d9af58080f30cfe329e40f4a -#- 2026-02-05 19:39:14 +0100 -#- Natacha Beck -#- container_mnt/mpn_wrap_defaceV3.sh
+628eeb7bc8e42048ab60ce5eff4c42c4f8522e26 -#- 2026-01-25 18:21:15 -0500 -#- Pierre Rioux -#- lib/README.single_subject_maker.md
+b0b6a32430e4587eac0a639c8f2bc27034935058 -#- 2026-06-29 16:11:40 -0400 -#- Pierre Rioux -#- lib/boutiques_bids_single_subject_maker.rb
+829515241da6437cfdb7ffa7a40995365ecea383 -#- 2026-05-04 13:21:17 -0400 -#- Pierre Rioux -#- lib/boutiques_bids_subject_file_selector.rb
+829515241da6437cfdb7ffa7a40995365ecea383 -#- 2026-05-04 13:21:17 -0400 -#- Pierre Rioux -#- lib/boutiques_bids_subject_subsetter.rb
+a66bf8efcb3ea2f8a7c94c5b3a2913d91be71338 -#- 2025-01-20 14:05:00 -0500 -#- Pierre Rioux -#- lib/boutiques_freesurfer_license_finder.rb
+f8f656d27f486ffe67a031fc040b0998a6908663 -#- 2024-09-09 16:46:55 -0400 -#- Pierre Rioux -#- lib/datalad_data_provider.rb
+1ee982572ff5526f5b52d0bee9259b0ee31ccec2 -#- 2024-09-09 15:48:50 -0400 -#- Pierre Rioux -#- lib/datalad_repository.rb
+e75805f14f52eae8371e567ad08c638ca457961b -#- 2024-11-04 12:41:36 -0500 -#- Pierre Rioux -#- lib/ebrains_datalad_data_provider.rb
+e75805f14f52eae8371e567ad08c638ca457961b -#- 2024-11-04 12:41:36 -0500 -#- Pierre Rioux -#- lib/ebrains_datalad_repository.rb
 e74cf314c779c65da036a2e85d3ff7290f3bec37 -#- 2019-05-22 11:33:45 -0400 -#- Pierre Rioux -#- lib/tests/check_dl_dp.rb
 f95da6ba22eb7ad0e08f0c508bc09c01d6b44097 -#- 2020-11-13 14:12:53 -0500 -#- Pierre Rioux -#- lib/tests/check_dl_dp2.rb
+00c76d67b157de1fb5031d8b1120f9951c36bc3e -#- 2024-02-09 13:10:43 -0500 -#- Pierre Rioux -#- openneuro/README.txt
+4261bda02392dfd37db9151e74b96700f426b102 -#- 2024-08-14 13:48:12 -0400 -#- Pierre Rioux -#- openneuro/app/controllers/open_neuro_controller.rb
+38a0b07cc43550d51923f2b34f0366f7901cffe5 -#- 2026-03-24 15:13:55 -0400 -#- Pierre Rioux -#- openneuro/app/models/open_neuro.rb
+6ead2481789b7b551d3048008c8a161a81197807 -#- 2024-06-05 17:12:44 -0400 -#- Pierre Rioux -#- openneuro/app/views/open_neuro/_about_logged_in.html.erb
+f28e2ee84a8885c0f2d4bd8e545fe3868edfd8be -#- 2024-02-15 13:14:43 -0500 -#- Pierre Rioux -#- openneuro/app/views/open_neuro/_about_not_logged_in.html.erb
+6ead2481789b7b551d3048008c8a161a81197807 -#- 2024-06-05 17:12:44 -0400 -#- Pierre Rioux -#- openneuro/app/views/open_neuro/select.html.erb
+25b35b3e7d8144309e4a46eef1858bad67127130 -#- 2025-04-23 16:16:21 -0400 -#- Pierre Rioux -#- openneuro/app/views/open_neuro/show.html.erb
+a9b3b35dd4fd9ae4bd6263e4aa33fdf1c95b5c66 -#- 2025-04-03 12:19:45 -0400 -#- Pierre Rioux -#- openneuro/config/openneuro_routes.rb
+6ead2481789b7b551d3048008c8a161a81197807 -#- 2024-06-05 17:12:44 -0400 -#- Pierre Rioux -#- openneuro/install.sh
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/asc3d_file/asc3d_file.rb
 de08c226ce1a54b4b223a2afb6f2cc69bc6e4c89 -#- 2019-03-03 12:56:30 -0500 -#- Pierre Rioux -#- userfiles/bids_app_output/bids_app_output.rb
 c2c322dac947c23db838d72cc0549a5fca8ba7e6 -#- 2019-07-10 17:01:14 -0400 -#- Pierre Rioux -#- userfiles/bids_dataset/bids_dataset.rb
 8d0d1afacd64a38e032c382d8fa159eb4c2aff45 -#- 2016-05-26 09:33:09 -0400 -#- Tristan Glatard -#- userfiles/bids_dataset/views/_bids_validator.html.erb
-8d0d1afacd64a38e032c382d8fa159eb4c2aff45 -#- 2016-05-26 09:33:09 -0400 -#- Tristan Glatard -#- userfiles/bids_dataset/views/_qc_panel.html.erb
-0edbddf4c732a8ea24013a15e301ab282821c33c -#- 2020-04-02 09:47:51 -0400 -#- Pierre Rioux -#- userfiles/bids_subject/bids_subject.rb
+d4fc049e6c18f2ad318f52fbf5fe87f97b307c2c -#- 2026-12-01 16:10:01 -0500 -#- Pierre Rioux -#- userfiles/bids_dataset/views/_qc_panel.html.erb
+f4453abacd43e2fd0c5337b292198ce9a76576a5 -#- 2023-07-13 13:17:33 -0400 -#- Pierre Rioux -#- userfiles/bids_subject/bids_subject.rb
+f4453abacd43e2fd0c5337b292198ce9a76576a5 -#- 2023-07-13 13:17:33 -0400 -#- Pierre Rioux -#- userfiles/bids_subject/views/_bids_validator.html.erb
+6df6b87ee83b732a03c4cc52b0cc9f59a31fa5a4 -#- 2025-05-20 15:54:45 +0200 -#- Natacha Beck -#- userfiles/cell_detection_output/cell_detection_output.rb
 c395894cb61173cfcfe7fd36c33a29b7495fc8cf -#- 2017-04-19 22:12:49 -0400 -#- Pierre Rioux -#- userfiles/civet_output/civet_output.rb
 1dafc55e4f658d6a146d30d2abd77f90e12e7779 -#- 2017-04-07 12:30:03 -0400 -#- Andrew Doyle -#- userfiles/civet_output/views/_civet_directories_explained.html.erb
-96f090d7a58adbd20a814de93b68160a18b27893 -#- 2017-05-09 11:35:08 -0400 -#- Natacha Beck -#- userfiles/civet_output/views/_civet_output.html.erb
+d4fc049e6c18f2ad318f52fbf5fe87f97b307c2c -#- 2026-12-01 16:10:01 -0500 -#- Pierre Rioux -#- userfiles/civet_output/views/_civet_output.html.erb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/civet_output/views/_qc_panel.html.erb
-bf5e593730242d791e03b616903974a49856e9c6 -#- 2023-01-18 10:50:58 -0500 -#- Natacha Beck -#- userfiles/civet_output/views/_surface_viewer.html.erb
+d4fc049e6c18f2ad318f52fbf5fe87f97b307c2c -#- 2026-12-01 16:10:01 -0500 -#- Pierre Rioux -#- userfiles/civet_output/views/_surface_viewer.html.erb
 84402b43f201733109ba63f44b5f85574c98b3af -#- 2015-01-16 16:41:27 -0500 -#- Natacha Beck -#- userfiles/civet_output/views/public/stylesheets/surface_viewer.css
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/civet_study/civet_study.rb
 c395894cb61173cfcfe7fd36c33a29b7495fc8cf -#- 2017-04-19 22:12:49 -0400 -#- Pierre Rioux -#- userfiles/civet_study/views/_civet_study.html.erb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/civet_study/views/_civetqc_legend.html.erb
 023db693c55581750f72ffb028d0b782910b91f5 -#- 2017-05-09 19:49:20 -0400 -#- Pierre Rioux -#- userfiles/civet_study/views/_qc_file.html.erb
-b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/civet_study/views/_study_subject.html.erb
+d4fc049e6c18f2ad318f52fbf5fe87f97b307c2c -#- 2026-12-01 16:10:01 -0500 -#- Pierre Rioux -#- userfiles/civet_study/views/_study_subject.html.erb
 c1d122128ef4a048312075dca904f2c424c8d159 -#- 2018-10-15 10:37:35 -0400 -#- Pierre Rioux -#- userfiles/civet_virtual_study/civet_virtual_study.rb
 c395894cb61173cfcfe7fd36c33a29b7495fc8cf -#- 2017-04-19 22:12:49 -0400 -#- Pierre Rioux -#- userfiles/civet_virtual_study/views/_civet_virtual_study.html.erb
 c395894cb61173cfcfe7fd36c33a29b7495fc8cf -#- 2017-04-19 22:12:49 -0400 -#- Pierre Rioux -#- userfiles/civet_virtual_study/views/_civetqc_legend.html.erb
 c395894cb61173cfcfe7fd36c33a29b7495fc8cf -#- 2017-04-19 22:12:49 -0400 -#- Pierre Rioux -#- userfiles/civet_virtual_study/views/_qc_file.html.erb
 2f44b4220338676f6096c519c968a27aa412c515 -#- 2018-08-28 17:51:14 -0400 -#- Pierre Rioux -#- userfiles/datalad_system_subset/datalad_system_subset.rb
-b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/dicom_collection/dicom_collection.rb
-b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/dicom_file/dicom_file.rb
+b13b3ce926faa63f9e5cd2e610d06c653c0af55c -#- 2026-12-01 15:51:26 -0500 -#- Natacha Beck -#- userfiles/dicom_collection/dicom_collection.rb
+b13b3ce926faa63f9e5cd2e610d06c653c0af55c -#- 2026-12-01 15:51:26 -0500 -#- Natacha Beck -#- userfiles/dicom_collection/views/_volume_viewer_loader.html.erb
+b13b3ce926faa63f9e5cd2e610d06c653c0af55c -#- 2026-12-01 15:51:26 -0500 -#- Natacha Beck -#- userfiles/dicom_file/dicom_file.rb
+b13b3ce926faa63f9e5cd2e610d06c653c0af55c -#- 2026-12-01 15:51:26 -0500 -#- Natacha Beck -#- userfiles/dicom_file/views/_volume_viewer_loader.html.erb
+3987224c0ad92379ee3832ecf0c55958480721b2 -#- 2025-11-12 13:30:31 -0500 -#- Natacha Beck -#- userfiles/dmt_ouput/dmt_output.rb
+7079acf5af6bb1579803cdb3f9dbc50014422967 -#- 2026-10-20 14:59:24 -0400 -#- Pierre Rioux -#- userfiles/explore_asl_output/explore_asl_output.rb
 6d138fd3a7a92abdbd18eca854dc5ae8bc865f50 -#- 2021-06-01 15:01:22 -0400 -#- Natacha Beck -#- userfiles/failed_civet_output/failed_civet_output.rb
+6c067ce0a3580c86fcc165d2e077ca8a069f4102 -#- 2025-12-11 17:12:37 -0500 -#- MontrealSergiy -#- userfiles/fast_surfer_output/fast_surfer_output.rb
 82502c273e288d2da1dd1854f8c879804f0630d7 -#- 2022-01-27 15:39:57 -0500 -#- Pierre Rioux -#- userfiles/fmri_prep_output/fmri_prep_output.rb
 483a6cb8651300d5bb14074e5e1a18eb524570df -#- 2018-08-31 14:28:18 -0400 -#- Natacha Beck -#- userfiles/freesurfer_license/freesurfer_license.rb
-38ed322ededdb2b28d2abd6e87c21e8dfc3bdbf5 -#- 2015-06-04 16:41:29 -0400 -#- Natacha Beck -#- userfiles/fsl_design_collection/fsl_design_collection.rb
-e29a7b58a517181a35cd56d2f4670d25bdebd015 -#- 2015-01-13 14:30:01 -0500 -#- Pierre Rioux -#- userfiles/fsl_design_file/fsl_design_file.rb
+7079acf5af6bb1579803cdb3f9dbc50014422967 -#- 2026-10-20 14:59:24 -0400 -#- Pierre Rioux -#- userfiles/fsl_design_collection/fsl_design_collection.rb
+7079acf5af6bb1579803cdb3f9dbc50014422967 -#- 2026-10-20 14:59:24 -0400 -#- Pierre Rioux -#- userfiles/fsl_design_file/fsl_design_file.rb
 874bec2cf705dcd30da8454742ffcd3862f59b5a -#- 2015-05-29 16:19:04 -0400 -#- Natacha Beck -#- userfiles/fsl_exchangeability_file/fsl_exchangeability_file.rb
 874bec2cf705dcd30da8454742ffcd3862f59b5a -#- 2015-05-29 16:19:04 -0400 -#- Natacha Beck -#- userfiles/fsl_f_contrast_file/fsl_f_contrast_file.rb
 e29a7b58a517181a35cd56d2f4670d25bdebd015 -#- 2015-01-13 14:30:01 -0500 -#- Pierre Rioux -#- userfiles/fsl_fast_output/fsl_fast_output.rb
@@ -221,20 +285,22 @@ e29a7b58a517181a35cd56d2f4670d25bdebd015 -#- 2015-01-13 14:30:01 -0500 -#- Pierr
 a7ea41a9765177254768620a8395d252fdb01379 -#- 2015-07-17 10:35:08 -0400 -#- Tristan Glatard -#- userfiles/fsl_melodic_output/views/_qc_panel.html.erb
 874bec2cf705dcd30da8454742ffcd3862f59b5a -#- 2015-05-29 16:19:04 -0400 -#- Natacha Beck -#- userfiles/fsl_t_contrast_file/fsl_t_contrast_file.rb
 028346588ded1386b27768a8d6537e00f4f22a3f -#- 2016-09-19 16:06:33 -0400 -#- Natacha Beck -#- userfiles/functional_nifti_file/functional_nifti_file.rb
-acab5ab2cf2b269f2076019822ba33d45a46450a -#- 2022-02-04 11:42:16 -0500 -#- Natacha Beck -#- userfiles/hippunfold_output/hippunfold_output.rb
+9a4f7fcebfb4c7252ba0c41fbdbed9cbb95d904b -#- 2023-01-30 13:41:09 -0500 -#- Pierre Rioux -#- userfiles/hippunfold_output/hippunfold_output.rb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/loris_subject/loris_subject.rb
-632145fa80413ba5a9fe81d5778303fe888fd1c9 -#- 2022-04-20 13:43:37 -0400 -#- Natacha Beck -#- userfiles/mgh_file/mgh_file.rb
-d7707ecc9a7cd9dbc6296c27a4234614387876bc -#- 2016-05-18 11:59:30 -0400 -#- Natacha Beck -#- userfiles/mgh_file/views/_qc_panel.html.erb
-e13d5b28f4d9297e1c0758b280a469e517d4845f -#- 2023-01-17 15:46:28 -0500 -#- Natacha Beck -#- userfiles/mgh_file/views/_volume_viewer_loader.html.erb
+b14f5ceeb695a0aa595316a18322eb61368ea529 -#- 2023-06-08 16:30:51 -0400 -#- Natacha Beck -#- userfiles/mcflirt_output/mcflirt_output.rb
+8ae34803aa0bf839637465e9ae6c0b5e7303d6ac -#- 2026-03-25 16:21:50 -0400 -#- Serge -#- userfiles/meg_qc_output/meg_qc_output.rb
+631acdedaa591e5124e75cce9d2580fb023322d2 -#- 2023-04-27 13:45:10 -0400 -#- Darius Valevicius -#- userfiles/melodic_output/melodic_output.rb
+06f2e2e37bdae8165b50177007794b1301dce679 -#- 2025-12-16 11:22:55 -0500 -#- Pierre Rioux -#- userfiles/mgh_file/mgh_file.rb
+f52f203ce1ae086f8b9393d9832516d4a7f9316e -#- 2026-06-09 14:49:04 -0400 -#- Serge -#- userfiles/mgh_file/views/_volume_viewer_loader.html.erb
+cbd01a3d027e31d2a72a49ce2b07cbc91a6fef8c -#- 2023-08-23 11:00:03 -0400 -#- Raúl RC -#- userfiles/micapipe_output/micapipe_output.rb
 80cb3079a57ce40416b47e0039b5e8fe22ba63ef -#- 2021-04-28 13:46:02 -0400 -#- Natacha Beck -#- userfiles/minc1_file/minc1_file.rb
 80cb3079a57ce40416b47e0039b5e8fe22ba63ef -#- 2021-04-28 13:46:02 -0400 -#- Natacha Beck -#- userfiles/minc2_file/minc2_file.rb
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/minc_collection/minc_collection.rb
-632145fa80413ba5a9fe81d5778303fe888fd1c9 -#- 2022-04-20 13:43:37 -0400 -#- Natacha Beck -#- userfiles/minc_file/minc_file.rb
-1ed8a9a5ec304d7135426fd2061a8f564a2c4d65 -#- 2019-06-03 14:19:36 -0400 -#- Pierre Rioux -#- userfiles/minc_file/views/_info_header.html.erb
+06f2e2e37bdae8165b50177007794b1301dce679 -#- 2025-12-16 11:22:55 -0500 -#- Pierre Rioux -#- userfiles/minc_file/minc_file.rb
+1dc1a02337e39f56257266b616de09ee488e23aa -#- 2026-06-04 15:55:12 -0400 -#- Serge -#- userfiles/minc_file/views/_info_header.html.erb
 44cb0bb20c0e52009f725a34e40446aa1f38da5e -#- 2017-01-19 16:22:23 -0500 -#- Pierre Rioux -#- userfiles/minc_file/views/_minc_navigator.html.erb
-aee4031f5a7ae15586f2ebdfa3d3c6edc70fd203 -#- 2016-05-17 13:23:45 -0400 -#- Natacha Beck -#- userfiles/minc_file/views/_qc_panel.html.erb
-bf5e593730242d791e03b616903974a49856e9c6 -#- 2023-01-18 10:50:58 -0500 -#- Natacha Beck -#- userfiles/minc_file/views/_volume_viewer.html.erb
-e13d5b28f4d9297e1c0758b280a469e517d4845f -#- 2023-01-17 15:46:28 -0500 -#- Natacha Beck -#- userfiles/minc_file/views/_volume_viewer_loader.html.erb
+b13b3ce926faa63f9e5cd2e610d06c653c0af55c -#- 2026-12-01 15:51:26 -0500 -#- Natacha Beck -#- userfiles/minc_file/views/_volume_viewer.html.erb
+f52f203ce1ae086f8b9393d9832516d4a7f9316e -#- 2026-06-09 14:49:04 -0400 -#- Serge -#- userfiles/minc_file/views/_volume_viewer_loader.html.erb
 7c915eec89b040292830a6b897588f06499de8cb -#- 2017-01-19 15:38:37 -0500 -#- Pierre Rioux -#- userfiles/minc_file/views/public/MincNavigator/LICENSE
 7c915eec89b040292830a6b897588f06499de8cb -#- 2017-01-19 15:38:37 -0500 -#- Pierre Rioux -#- userfiles/minc_file/views/public/MincNavigator/README.md
 7c915eec89b040292830a6b897588f06499de8cb -#- 2017-01-19 15:38:37 -0500 -#- Pierre Rioux -#- userfiles/minc_file/views/public/MincNavigator/css/font-awesome/HELP-US-OUT.txt
@@ -323,20 +389,38 @@ e13d5b28f4d9297e1c0758b280a469e517d4845f -#- 2023-01-17 15:46:28 -0500 -#- Natac
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/minc_file/views/public/color_maps/spectral-brainview.txt
 b6809eab52aeeb67e563911bd09a8f31bc402c0b -#- 2015-01-13 14:14:12 -0500 -#- Pierre Rioux -#- userfiles/minc_file/views/public/color_maps/spectral-spectrum.txt
 bf5e593730242d791e03b616903974a49856e9c6 -#- 2023-01-18 10:50:58 -0500 -#- Natacha Beck -#- userfiles/minc_file/views/public/images/brainbrowser-loader.gif
-e13d5b28f4d9297e1c0758b280a469e517d4845f -#- 2023-01-17 15:46:28 -0500 -#- Natacha Beck -#- userfiles/minc_file/views/public/javascripts/brainbrowser.volume-viewer.min.js
-0f58921056a46760b19ca43f78ea3175afdad272 -#- 2020-01-06 12:18:11 -0500 -#- Natacha Beck -#- userfiles/minc_file/views/public/stylesheets/volume_viewer.css
-632145fa80413ba5a9fe81d5778303fe888fd1c9 -#- 2022-04-20 13:43:37 -0400 -#- Natacha Beck -#- userfiles/nifti_file/nifti_file.rb
-d7707ecc9a7cd9dbc6296c27a4234614387876bc -#- 2016-05-18 11:59:30 -0400 -#- Natacha Beck -#- userfiles/nifti_file/views/_qc_panel.html.erb
-e13d5b28f4d9297e1c0758b280a469e517d4845f -#- 2023-01-17 15:46:28 -0500 -#- Natacha Beck -#- userfiles/nifti_file/views/_volume_viewer_loader.html.erb
+b13b3ce926faa63f9e5cd2e610d06c653c0af55c -#- 2026-12-01 15:51:26 -0500 -#- Natacha Beck -#- userfiles/minc_file/views/public/javascripts/brainbrowser.volume-viewer.min.js
+9e362e2a1974843f36b435138d9ea9b9706c5181 -#- 2025-08-14 14:25:57 -0400 -#- Natacha Beck -#- userfiles/minc_file/views/public/stylesheets/volume_viewer.css
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/mpn_freesurfer_mideface_output/mpn_freesurfer_mideface_output.rb
+06f2e2e37bdae8165b50177007794b1301dce679 -#- 2025-12-16 11:22:55 -0500 -#- Pierre Rioux -#- userfiles/nifti_file/nifti_file.rb
+f52f203ce1ae086f8b9393d9832516d4a7f9316e -#- 2026-06-09 14:49:04 -0400 -#- Serge -#- userfiles/nifti_file/views/_volume_viewer_loader.html.erb
 b73880e8ddb66cb95043b25adc949adcdbee30e2 -#- 2022-01-31 18:55:31 -0500 -#- Natacha Beck -#- userfiles/npy_file/npy_file.rb
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/obj_file/obj_file.rb
 379ffed0eb1a5bbf8eb87758a7117d8aa065a711 -#- 2022-10-07 10:15:09 -0400 -#- Darius Valevicius -#- userfiles/oxford_asl_output/oxford_asl_output.rb
-b73880e8ddb66cb95043b25adc949adcdbee30e2 -#- 2022-01-31 18:55:31 -0500 -#- Natacha Beck -#- userfiles/ply_file/ply_file.rb
+06f2e2e37bdae8165b50177007794b1301dce679 -#- 2025-12-16 11:22:55 -0500 -#- Pierre Rioux -#- userfiles/ply_file/ply_file.rb
 b73880e8ddb66cb95043b25adc949adcdbee30e2 -#- 2022-01-31 18:55:31 -0500 -#- Natacha Beck -#- userfiles/ply_file/views/_ply_viewer.html.erb
 b73880e8ddb66cb95043b25adc949adcdbee30e2 -#- 2022-01-31 18:55:31 -0500 -#- Natacha Beck -#- userfiles/ply_file/views/public/PlyViewer/index.html
 b73880e8ddb66cb95043b25adc949adcdbee30e2 -#- 2022-01-31 18:55:31 -0500 -#- Natacha Beck -#- userfiles/ply_file/views/public/PlyViewer/js/threecontext.js
 b73880e8ddb66cb95043b25adc949adcdbee30e2 -#- 2022-01-31 18:55:31 -0500 -#- Natacha Beck -#- userfiles/ply_file/views/public/PlyViewer/js/ui.js
+07521468f3936f79036d48d8b0703f5d5656d2c0 -#- 2026-11-24 14:19:29 -0500 -#- Natacha Beck -#- userfiles/png_file/png_file.rb
+07521468f3936f79036d48d8b0703f5d5656d2c0 -#- 2026-11-24 14:19:29 -0500 -#- Natacha Beck -#- userfiles/png_file/views/_volume_viewer_loader.html.erb
 f5f7e4191438cfe71891734e4e56b10e91fe8e23 -#- 2015-01-13 14:18:10 -0500 -#- Pierre Rioux -#- userfiles/recon_all_base_output/recon_all_base_output.rb
 f5f7e4191438cfe71891734e4e56b10e91fe8e23 -#- 2015-01-13 14:18:10 -0500 -#- Pierre Rioux -#- userfiles/recon_all_cross_sectional_output/recon_all_cross_sectional_output.rb
 b737fd242feced24dc3aae6db33d11c8107028b2 -#- 2015-04-20 17:01:18 -0400 -#- Natacha Beck -#- userfiles/recon_all_longi_output/recon_all_longi_output.rb
 f5f7e4191438cfe71891734e4e56b10e91fe8e23 -#- 2015-01-13 14:18:10 -0500 -#- Pierre Rioux -#- userfiles/recon_all_output/recon_all_output.rb
 028346588ded1386b27768a8d6537e00f4f22a3f -#- 2016-09-19 16:06:33 -0400 -#- Natacha Beck -#- userfiles/structural_nifti_file/structural_nifti_file.rb
+b662902f0104195c5a3d04a5e4b6c21dfffe9853 -#- 2026-06-29 16:32:46 -0400 -#- Serge -#- userfiles/surf_file/surf_file.rb
+b0b6a32430e4587eac0a639c8f2bc27034935058 -#- 2026-06-29 16:11:40 -0400 -#- Pierre Rioux -#- userfiles/surface_file/surface_file.rb
+985ff7c1d30d72a3b01216dd55b625e3d4471dbf -#- 2026-12-01 15:50:07 -0500 -#- Hugues Lamy -#- userfiles/surface_file/views/_surface_viewer.html.erb
+473f939119de94fec83127fd5a29b91f7cb24f8b -#- 2026-11-24 13:49:13 -0500 -#- Hugues Lamy -#- userfiles/surface_file/views/javascripts/_brainbrowser_surface.js.erb
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/surface_file/views/public/stylesheets/surface_viewer.css
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/surface_file/views/surface_viewer/_data_range_box_div.html.erb
+985ff7c1d30d72a3b01216dd55b625e3d4471dbf -#- 2026-12-01 15:50:07 -0500 -#- Hugues Lamy -#- userfiles/surface_file/views/surface_viewer/_display_div.html.erb
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/surface_file/views/surface_viewer/_shapes_div.html.erb
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/surface_file/views/surface_viewer/_surface_choice_div.html.erb
+985ff7c1d30d72a3b01216dd55b625e3d4471dbf -#- 2026-12-01 15:50:07 -0500 -#- Hugues Lamy -#- userfiles/surface_file/views/surface_viewer/_view_div.html.erb
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/surface_file/views/surface_viewer/view_div/_autorotate_controller.html.erb
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/surface_file/views/surface_viewer/view_div/_background_controller.html.erb
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/surface_file/views/surface_viewer/view_div/_colormap_controller.html.erb
+e42b938ef2ec69d4d5ff4808a8d131ffa1dd2278 -#- 2026-04-01 13:50:29 +0200 -#- Natacha Beck -#- userfiles/surface_file/views/surface_viewer/view_div/_view_controller.html.erb
+ec58951314f4aaaaadc3fe0e75320052d69478c4 -#- 2023-04-27 13:44:43 -0400 -#- Darius Valevicius -#- userfiles/tapas_physio_output/tapas_physio_output.rb
