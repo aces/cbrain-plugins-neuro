@@ -3,7 +3,7 @@
 #
 # CBRAIN Project
 #
-# Copyright (C) 2008-2012
+# Copyright (C) 2008-2026
 # The Royal Institution for the Advancement of Learning
 # McGill University
 #
@@ -18,13 +18,13 @@
 # GNU General Public License for more details.
 #
 # You should have received a copy of the GNU General Public License
-# along with this program.  If not, see <http://www.gnu.org/licenses/>.  
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #
 -%>
 
 
 <% if @userfile.is_locally_synced? %>
-<%= render :file => BidsDataset.find_viewer(:bids_validator).partial_path %>
+<%= render :partial => BidsDataset.find_viewer(:bids_validator).partial_path %>
 <% else %>
   This file must be synced locally to view QC data.
 <% end %>

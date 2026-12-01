@@ -3,7 +3,7 @@
 #
 # CBRAIN Project
 #
-# Copyright (C) 2008-2012
+# Copyright (C) 2008-2026
 # The Royal Institution for the Advancement of Learning
 # McGill University
 #
@@ -72,7 +72,7 @@
                       :class => "action_link"
 %>
 
-<%= render :file    => FileCollection.find_viewer(:file_collection).partial_path,
+<%= render :partial => FileCollection.find_viewer(:file_collection).partial_path,
            :locals  => { :base_directory => base_dir }
 %>
 
