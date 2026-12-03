@@ -81,7 +81,6 @@
             "value-choices":
                     [-1, 1, 2, 3, 4, 6],
             "minimum": -1,
-            "exclusive-minimum": false,
             "maximum": 10,
             "exclusive-minimum": false
         },
