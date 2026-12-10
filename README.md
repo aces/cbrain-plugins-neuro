@@ -15,6 +15,7 @@ This package provides some tasks and models supporting:
 * parts of the [FreeSurfer](http://freesurfer.net/) suite.
 * parts of the FMRIB Software Library ([FSL](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)).
 * parts of the [MNI tools](http://www.bic.mni.mcgill.ca/ServicesSoftware/HomePage).
+* [AFNI participant-level preprocessing, fMRI analysis, and QC tools](AFNI.md).
 
 
 
