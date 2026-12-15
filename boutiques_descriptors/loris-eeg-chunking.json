@@ -1,0 +1,36 @@
+{
+    "name": "LorisEEGchunking",
+    "description": "Creates chunks from one or more .edf files for the LORIS EEG browser visualization component.",
+    "tool-version": "v0.1.0",
+    "schema-version": "0.5",
+    "command-line": "python /Loris-MRI/python/react-series-data-viewer/edf_to_chunks.py [files] [destination]",
+    "container-image": {
+        "image": "lorismri/chunking:v1",
+        "type": "singularity",
+        "index": "docker://"
+    },
+    "inputs": [
+        {
+            "id": "files",
+            "name": "one or more .edf files to convert to a directory of chunks",
+            "optional": false,
+            "type": "File",
+            "value-key": "[files]"
+        },
+        {
+            "command-line-flag": "--destination",
+            "id": "destination",
+            "name": "optional destination for all the chunk directories",
+            "optional": true,
+            "type": "String",
+            "value-key": "[destination]"
+        }
+    ],
+    "output-files" : [{
+        "id" : "output_dir",
+        "name" : "Output Directory",
+        "description" : "This is the directory where the overall outputs are to be stored.",
+        "path-template" : "[destination]",
+        "optional" : false
+    }]
+}
