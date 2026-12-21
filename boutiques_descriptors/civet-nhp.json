@@ -1,0 +1,490 @@
+{
+  "name":                "CIVET-NHP",
+  "tool-version":        "3.0.0",
+  "author":              "C.Y. Lepage et al.",
+  "description":         "This tool runs the CIVET Processing Pipeline",
+  "url":                 "https://www.bic.mni.mcgill.ca/ServicesSoftware/CIVET",
+  "descriptor-url":      "https://github.com/aces/cbrain-plugins-neuro/blob/master/cbrain_task_descriptors/civet-nhp.json",
+  "command-line":        "test -f [INPUTFILE] && mkdir -p civet_in && cp -f [INPUTFILE] civet_in/[INPUTFILE] ; test -d [INPUTFILE] && ln -f -s [INPUTFILE] civet_in ; CIVET_Processing_Pipeline -sourcedir civet_in -targetdir civet_out [MODEL] [TEMPLATE] [SURFREGMODEL] [SURFATLAS] [INPUT-STX] [MULTISPECTRAL] [SPECTRAL-MASK] [MASK-BLOOD-VESSELS] [PRE-MASKED] [OUT-NIFTI] [N3DIST] [PVE-ADVANCED] [PVE-CLASSIC] [LSQ6] [LSQ12] [INTERP] [HEADHEIGHT] [NO-SURFACES] [COMBINESURF] [THICKNESSMETHODS] [THICKNESSKERNELS] [GAUSSIAN] [RESAMPLESURF] [RESAMPLE-AREAS] [RESAMPLE-VOLUMES] [VBM] [VBM-FWHM] [VBM-SYMMETRY] [VBM-CEREBELLUM] -spawn -run [PREFIX] [SUBIDS]",
+  "schema-version":      "0.5",
+  "inputs":              [
+    {
+      "id":          "inputfile",
+      "name":        "Input volume(s)",
+      "description": "A single file, or a folder of files containing the volumes to process. Files must be named according to CIVET's conventions (e.g. 'prefix_subid_t1.mnc')",
+      "type":        "File",
+      "optional":    false,
+      "value-key":   "[INPUTFILE]"
+    },
+    {
+      "id":          "prefix",
+      "name":        "Prefix",
+      "description": "A single string describing the study; will be looked up as the first part of the input filenames",
+      "type":        "String",
+      "optional":    false,
+      "command-line-flag": "-prefix",
+      "value-key":   "[PREFIX]"
+    },
+    {
+      "id":          "subids",
+      "name":        "Subject IDs",
+      "description": "A set of IDs for the subjects to process; will be looked up as the second part of the input filenames",
+      "type":        "String",
+      "list":        true,
+      "optional":    false,
+      "min-list-entries": 1,
+      "list-separator": " ",
+      "value-key":   "[SUBIDS]"
+    },
+    {
+      "id":                "premasked",
+      "name":              "T1 is already pre-masked",
+      "description":       "T1 image already skull masked, with background=0. Mask will be deduced from thresholding if no user-mask given.",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     false,
+      "command-line-flag": "-pre-masked",
+      "value-key":         "[PRE-MASKED]"
+    },
+    {
+      "id":                "input_is_stx",
+      "name":              "Input is already in stereotaxic space",
+      "description":       "Assume that the input volume is already linearly registered to stx space; this skips the linear registration steps",
+      "type":              "Flag",
+      "optional":          true,
+      "command-line-flag": "-input_is_stx",
+      "value-key":         "[INPUT-STX]"
+    },
+    {
+      "id":                "nifti",
+      "name":              "NIfTI outputs",
+      "description":       "Output files in NIfTI format",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     false,
+      "command-line-flag": "-nifti",
+      "value-key":         "[OUT-NIFTI]"
+    },
+    {
+      "id":                "model",
+      "name":              "Volume model",
+      "description":       "Model for volume registration",
+      "type":              "String",
+      "optional":          false,
+      "default-value":     "icbm152nl_09s",
+      "command-line-flag": "-model",
+      "value-key":         "[MODEL]",
+      "value-choices":     [
+        "colin27",
+        "icbm152nl",
+        "icbm152lin",
+        "icbm152nl_09s",
+        "ibis-v24",
+        "ADNIhires",
+        "NMTmacaque",
+        "NCBRchimp"
+      ]
+    },
+    {
+      "id":                "template",
+      "name":              "Template",
+      "description":       "Define the template for image processing in stereotaxic space (human: 0.50, 0.75, 1.00, 1.50, 2.00, 3.00, 4.00, 6.00 [default 1.00]; macaque: 0.25, 0.50 [default 0.25]; chimpanzee: 0.40, 0.80).",
+      "type":              "String",
+      "optional":          false,
+      "default-value":     "1.00",
+      "command-line-flag": "-template",
+      "value-key":         "[TEMPLATE]",
+      "value-choices":     [
+        "0.25",
+        "0.40",
+        "0.50",
+        "0.75",
+        "0.80",
+        "1.00",
+        "1.50",
+        "2.00",
+        "3.00",
+        "4.00",
+        "6.00"
+      ]
+    },
+    {
+      "id":                "interp",
+      "name":              "Interpolation",
+      "description":       "Volume interpolation method from native to stereotaxic space",
+      "type":              "String",
+      "optional":          false,
+      "default-value":     "trilinear",
+      "command-line-flag": "-interp",
+      "value-key":         "[INTERP]",
+      "value-choices":     [
+        "trilinear",
+        "tricubic",
+        "sinc"
+      ]
+    },
+    {
+      "id":                "n3_dist",
+      "name":              "N3 distance",
+      "description":       "N3 spline distance in mm (suggested values: 200 for 1.5T scan; 125 or 100 for 3T scan)",
+      "type":              "Number",
+      "optional":          false,
+      "minimum":           0,
+      "maximum":           300,
+      "default-value":     75,
+      "command-line-flag": "-N3-distance",
+      "value-key":         "[N3DIST]"
+    },
+    {
+      "id":                "lsq12",
+      "name":              "LSQ 12",
+      "description":       "Use 12-parameter transformation for linear registration",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     true,
+      "command-line-flag": "-lsq12",
+      "value-key":         "[LSQ12]"
+    },
+    {
+      "id":                "lsq6",
+      "name":              "LSQ 6",
+      "description":       "Use 6-parameter transformation for linear registration",
+      "type":              "Flag",
+      "optional":          true,
+      "command-line-flag": "-lsq6",
+      "value-key":         "[LSQ6]"
+    },
+    {
+      "id":                "headheight",
+      "name":              "Head height",
+      "description":       "Head height in mm for neck cropping (175mm for human, 110mm for chimp, 50mm for macaque, or use 0 for none).",
+      "type":              "Number",
+      "optional":          true,
+      "command-line-flag": "-headheight",
+      "value-key":         "[HEADHEIGHT]"
+    },
+    {
+      "id":                "multispectral",
+      "name":              "Use multispectral",
+      "description":       "Use T1, T2 and PD native files for tissue classification.",
+      "type":              "Flag",
+      "optional":          true,
+      "command-line-flag": "-multispectral",
+      "value-key":         "[MULTISPECTRAL]"
+    },
+    {
+      "id":                "spectral_mask",
+      "name":              "Use spectral mask",
+      "description":       "Use T1, T2 and PD stereotaxic files for brain masking.",
+      "type":              "Flag",
+      "optional":          true,
+      "command-line-flag": "-spectral_mask",
+      "value-key":         "[SPECTRAL-MASK]"
+    },
+    {
+      "id":                "mask_blood_vessels",
+      "name":              "Mask blood vessels",
+      "description":       "Mask blood vessels prior to white surface extraction",
+      "type":              "Flag",
+      "optional":          true,
+      "command-line-flag": "-mask-blood-vessels",
+      "value-key":         "[MASK-BLOOD-VESSELS]"
+    },
+    {
+      "id":                "pve_advanced",
+      "name":              "PVE advanced",
+      "description":       "Selects the advanced combination of PVE options",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     true,
+      "command-line-flag": "-correct-pve -subcortical -mask-cerebellum",
+      "value-key":         "[PVE-ADVANCED]",
+      "disables-inputs":   [
+        "pve_classic"
+      ]
+    },
+    {
+      "id":                "pve_classic",
+      "name":              "PVE classic",
+      "description":       "Selects the classic combination of PVE options",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     false,
+      "command-line-flag": "-no-correct-pve -no-subcortical -no-mask-cerebellum",
+      "value-key":         "[PVE-CLASSIC]",
+      "disables-inputs":   [
+        "pve_advanced"
+      ]
+    },
+    {
+      "id":                "surfreg_model",
+      "name":              "Surface model",
+      "description":       "Model for surface registration",
+      "type":              "String",
+      "optional":          false,
+      "default-value":     "icbm152MCsym",
+      "command-line-flag": "-surfreg-model",
+      "value-key":         "[SURFREGMODEL]",
+      "value-choices":     [
+        "icbm152MCsym",
+        "colinMCasym",
+        "samirMCasym",
+        "NMTmacaque",
+        "NCBRchimpsym"
+      ]
+    },
+    {
+      "id":                "thickness_methods",
+      "name":              "Thickness methods",
+      "description":       "Compute cortical thickness and blur [tlink][:tlaplace][:tfs] [fwhm1][:fwhm2]:...[:fwhmN]; a list of methods separated by ':' is accepted",
+      "type":              "String",
+      "optional":          false,
+      "default-value":     "tlaplace",
+      "command-line-flag": "-thickness",
+      "value-key":         "[THICKNESSMETHODS]"
+    },
+    {
+      "id":            "thickness_kernels",
+      "name":          "Thickness kernels",
+      "description":   "Provide the kernel value for the thickness method; a list of integers separated by a ':' is accepted",
+      "type":          "String",
+      "optional":      false,
+      "default-value": "30",
+      "value-key":     "[THICKNESSKERNELS]"
+    },
+    {
+      "id":                "surf_atlas",
+      "name":              "Surface parcellation",
+      "description":       "Define the atlas for surface parcellation: 'lobes' (coarse lobar parcellation, symmetric), 'AAL' (AAL parcellation, asymmetric, based on Colin brain), 'DKT' (DKT-40 parcellation, asymmetric), 'D99' (D99 parcellation for macaque, symmetric), 'CHARM1' (CHARM Level-1 (N=4) parcellation for macaque, symmetric), 'CHARM2' (CHARM Level-2 (N=17) parcellation for macaque, symmetric), 'CHARM3' (CHARM Level-3 (N=36) parcellation for macaque, symmetric), 'CHARM4' (CHARM Level-4 (N=52) parcellation for macaque, symmetric), 'CHARM5' (CHARM Level-5 (N=84) parcellation for macaque, symmetric), 'CHARM6' (CHARM Level-6 (N=127), parcellation for macaque, symmetric), 'DAVI130' (Davi130 on Juna.Chimp (N=47) parcellation for chimpanzee, not symmetric) [default: lobes]",
+      "type":              "String",
+      "optional":          false,
+      "default-value":     "lobes",
+      "command-line-flag": "-surface-atlas",
+      "value-key":         "[SURFATLAS]",
+      "value-choices":     [
+        "lobes",
+        "AAL",
+        "DKT",
+        "D99",
+        "CHARM1",
+        "CHARM2",
+        "CHARM3",
+        "CHARM4",
+        "CHARM5",
+        "CHARM6",
+        "DAVI130"
+      ]
+    },
+    {
+      "id":                "nosurfaces",
+      "name":              "Do not compute surfaces",
+      "description":       "Don't build surfaces",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     false,
+      "command-line-flag": "-no-surfaces",
+      "value-key":         "[NO-SURFACES]"
+    },
+    {
+      "id":                "combine_surface",
+      "name":              "Combine left/right surfaces",
+      "description":       "Combine left/right surfaces",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     true,
+      "command-line-flag": "-combine-surfaces",
+      "value-key":         "[COMBINESURF]"
+    },
+    {
+      "id":                "gaussian_curvature",
+      "name":              "Gaussian curvature",
+      "description":       "Produce Gaussian curvature maps on surfaces (blurred like thickness)",
+      "type":              "Flag",
+      "optional":          true,
+      "command-line-flag": "-gaussian-curvature",
+      "value-key":         "[GAUSSIAN]"
+    },
+    {
+      "id":                "resample_surfaces",
+      "name":              "Resample surfaces",
+      "description":       "Resample cortical surfaces to obtain elemental vertex areas and volumes",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     true,
+      "command-line-flag": "-resample-surfaces",
+      "value-key":         "[RESAMPLESURF]"
+    },
+    {
+      "id":                "resample_kernel_areas",
+      "name":              "Kernel size areas",
+      "description":       "FWHM for resampled surface areas\nList of integers separated by a ':' is accepted for version 2.0.0 and later",
+      "type":              "String",
+      "optional":          true,
+      "command-line-flag": "-area-fwhm",
+      "value-key":         "[RESAMPLE-AREAS]",
+      "requires-inputs":   [
+        "resample_surfaces"
+      ]
+    },
+    {
+      "id":                "resample_kernel_volumes",
+      "name":              "Kernel size volumes",
+      "description":       "FWHM for resampled surface volumes\nList of integers separated by a ':' is accepted for version 2.0.0 and later",
+      "type":              "String",
+      "optional":          true,
+      "command-line-flag": "-volume-fwhm",
+      "value-key":         "[RESAMPLE-VOLUMES]",
+      "requires-inputs":   [
+        "resample_surfaces"
+      ]
+    },
+    {
+      "id":                "vbm",
+      "name":              "VBM",
+      "description":       "Process VBM files for analysis",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     false,
+      "command-line-flag": "-VBM",
+      "value-key":         "[VBM]"
+    },
+    {
+      "id":                "vbm_fwhm",
+      "name":              "VBM FWHM",
+      "description":       "Blurring kernel size in mm for volume",
+      "type":              "Number",
+      "optional":          true,
+      "default-value":     8,
+      "command-line-flag": "-VBM-fwhm",
+      "value-key":         "[VBM-FWHM]"
+    },
+    {
+      "id":                "vbm_symmetry",
+      "name":              "Run VBM symmetry",
+      "description":       "Run symmetry tools",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     false,
+      "command-line-flag": "-VBM-symmetry",
+      "value-key":         "[VBM-SYMMETRY]"
+    },
+    {
+      "id":                "vbm_cerebellum",
+      "name":              "Keep VBM cerebellum",
+      "description":       "Keep cerebellum in VBM maps",
+      "type":              "Flag",
+      "optional":          true,
+      "default-value":     false,
+      "command-line-flag": "-VBM-cerebellum",
+      "value-key":         "[VBM-CEREBELLUM]"
+    }
+  ],
+  "groups":              [
+    {
+      "id":      "files",
+      "name":    "Input and output files options",
+      "members": [
+        "inputfile",
+        "prefix",
+        "subids",
+        "premasked",
+        "input_is_stx",
+        "nifti"
+      ]
+    },
+    {
+      "id":      "volume_options",
+      "name":    "Volume options",
+      "members": [
+        "model",
+        "template",
+        "lsq12",
+        "lsq6",
+        "interp",
+        "headheight",
+        "multispectral",
+        "spectral_mask",
+        "mask_blood_vessels",
+        "n3_dist",
+        "pve_advanced",
+        "pve_classic"
+      ]
+    },
+    {
+      "id":      "surface_options",
+      "name":    "Surface options",
+      "members": [
+        "nosurfaces",
+        "surfreg_model",
+        "combine_surface",
+        "thickness_methods",
+        "thickness_kernels",
+        "gaussian_curvature",
+        "resample_surfaces",
+        "surf_atlas",
+        "resample_kernel_areas",
+        "resample_kernel_volumes"
+      ]
+    },
+    {
+      "id":      "vbm_options",
+      "name":    "VBM options",
+      "members": [
+        "vbm",
+        "vbm_fwhm",
+        "vbm_symmetry",
+        "vbm_cerebellum"
+      ]
+    }
+  ],
+  "output-files":        [
+    {
+      "id":            "civet_out",
+      "name":          "CIVET Output",
+      "description":   "The CIVET output with new processing results in it",
+      "optional":      false,
+      "path-template": "civet_out/*"
+    }
+  ],
+  "suggested-resources": {
+    "cpu-cores": 1,
+    "ram": 4,
+    "walltime-estimate": 25000
+  },
+  "tags":                {
+    "domain": [
+      "CIVET",
+      "MRI",
+      "anatomical",
+      "cortical thickness",
+      "imaging",
+      "minc",
+      "neuroimaging",
+      "parcellation",
+      "quality control",
+      "segmentation",
+      "surface",
+      "volumetric analysis",
+      "macaque",
+      "primate",
+      "chimpanzee",
+      "human"
+    ]
+  },
+  "custom":              {
+    "cbrain:author":               "Pierre Rioux",
+    "cbrain:readonly-input-files": true,
+    "cbrain:input_notes": [
+      "This form does not validate for inconsistent (or incompatible) values for all the parameters.",
+      "Please refer to the documentation to make sure they all make sense together."
+    ],
+    "cbrain:integrator_modules":   {
+      "BoutiquesCivetPostprocessor": {
+        "folder_name": "civet_out"
+      },
+      "BoutiquesOutputFileTypeSetter": {
+        "civet_out": "CivetOutput"
+      }
+    }
+  }
+}
