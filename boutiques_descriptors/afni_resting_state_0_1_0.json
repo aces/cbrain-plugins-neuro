@@ -1,0 +1,73 @@
+{
+  "name": "AFNI Resting State",
+  "tool-version": "0.1.0",
+  "schema-version": "0.5",
+  "description": "Single-participant native-space BOLD preprocessing and nuisance regression. Returns residual time series for downstream analysis.",
+  "command-line": "bash /afni-wrapper/afni_resting_state.sh [SUBJECT_ID] [ANATOMY] [DISCARD_TRS] [RUNS]",
+  "container-image": {
+    "type": "singularity",
+    "index": "docker://",
+    "image": "afni/afni_docker_universal@sha256:f06bdaa433e84f66fc3aa65750f1ec7c2db065b5e9e0b59e6e920e066bdf8b9d"
+  },
+  "inputs": [
+    {
+      "id": "subject_id",
+      "name": "Participant ID",
+      "description": "Letters, digits, underscores, or hyphens, starting with a letter or digit.",
+      "type": "String",
+      "value-key": "[SUBJECT_ID]"
+    },
+    {
+      "id": "anatomy",
+      "name": "T1-weighted anatomy",
+      "description": "One native-space 3D T1-weighted .nii or .nii.gz volume.",
+      "type": "File",
+      "value-key": "[ANATOMY]"
+    },
+    {
+      "id": "discard_trs",
+      "name": "Discarded initial volumes per run",
+      "description": "Use the acquisition-specific count. Zero keeps every acquired volume.",
+      "type": "Number",
+      "value-key": "[DISCARD_TRS]",
+      "integer": true,
+      "minimum": 0,
+      "default-value": 0
+    },
+    {
+      "id": "runs",
+      "name": "Ordered resting-state runs",
+      "description": "One or more native-space 4D single-echo .nii or .nii.gz runs in acquisition order.",
+      "type": "File",
+      "value-key": "[RUNS]",
+      "list": true,
+      "min-list-entries": 1
+    }
+  ],
+  "output-files": [
+    {
+      "id": "results",
+      "name": "Resting-state results and QC",
+      "description": "Residual time series, nuisance regressors, censoring and the AFNI HTML QC report.",
+      "path-template": "[SUBJECT_ID].rest"
+    },
+    {
+      "id": "proc_script",
+      "name": "Generated processing script",
+      "description": "AFNI-generated tcsh script.",
+      "path-template": "proc.[SUBJECT_ID].rest"
+    },
+    {
+      "id": "log",
+      "name": "Resting-state execution log",
+      "description": "AFNI version, generation and execution output.",
+      "path-template": "output.proc.[SUBJECT_ID].rest"
+    }
+  ],
+  "custom": {
+    "cbrain:plugins-container-bindmount": "/afni-wrapper",
+    "cbrain:override-input-string-ruby-regex": {
+      "subject_id": "\\A[A-Za-z0-9][A-Za-z0-9_-]*\\z"
+    }
+  }
+}

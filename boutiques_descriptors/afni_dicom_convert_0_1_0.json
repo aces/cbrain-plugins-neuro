@@ -1,0 +1,45 @@
+{
+  "name": "AFNI DICOM Convert",
+  "tool-version": "0.1.0",
+  "schema-version": "0.5",
+  "description": "Convert a single participant\u2019s DICOM collection into NIfTI images and sidecars using the dcm2niix bundled with AFNI.",
+  "command-line": "bash /afni-wrapper/afni_dicom_convert.sh [DICOM]",
+  "container-image": {
+    "type": "singularity",
+    "index": "docker://",
+    "image": "afni/afni_docker_universal@sha256:f06bdaa433e84f66fc3aa65750f1ec7c2db065b5e9e0b59e6e920e066bdf8b9d"
+  },
+  "inputs": [
+    {
+      "id": "dicom",
+      "name": "DICOM collection",
+      "description": "A FileCollection containing one participant\u2019s DICOM files, organized by acquisition.",
+      "type": "File",
+      "value-key": "[DICOM]"
+    }
+  ],
+  "output-files": [
+    {
+      "id": "images",
+      "name": "Converted images",
+      "description": "NIfTI images and sidecars with patient fields omitted by the converter.",
+      "path-template": "afni-converted"
+    },
+    {
+      "id": "log",
+      "name": "Conversion log",
+      "description": "dcm2niix output. The log may contain original filenames.",
+      "path-template": "afni-dicom-convert.log"
+    }
+  ],
+  "custom": {
+    "cbrain:plugins-container-bindmount": "/afni-wrapper",
+    "cbrain:integrator_modules": {
+      "BoutiquesFileTypeVerifier": {
+        "dicom": [
+          "FileCollection"
+        ]
+      }
+    }
+  }
+}

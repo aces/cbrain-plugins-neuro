@@ -1,0 +1,76 @@
+{
+  "name": "AFNI Anatomical Warp",
+  "tool-version": "0.1.0",
+  "schema-version": "0.5",
+  "description": "Skull-strip a T1 image and estimate its nonlinear registration to the selected AFNI SSW template.",
+  "command-line": "bash /afni-wrapper/afni_anatomical_warp.sh [SUBJECT_ID] [ANATOMY] [TEMPLATE] [AFFINE_COST]",
+  "container-image": {
+    "type": "singularity",
+    "index": "docker://",
+    "image": "afni/afni_docker_universal@sha256:f06bdaa433e84f66fc3aa65750f1ec7c2db065b5e9e0b59e6e920e066bdf8b9d"
+  },
+  "inputs": [
+    {
+      "id": "subject_id",
+      "name": "Participant ID",
+      "description": "Letters, digits, underscores, or hyphens, starting with a letter or digit.",
+      "type": "String",
+      "value-key": "[SUBJECT_ID]"
+    },
+    {
+      "id": "anatomy",
+      "name": "T1-weighted anatomy",
+      "description": "One native-space 3D T1-weighted .nii or .nii.gz volume.",
+      "type": "File",
+      "value-key": "[ANATOMY]"
+    },
+    {
+      "id": "template",
+      "name": "SSW template",
+      "description": "AFNI multi-volume reference supplied by the container.",
+      "type": "String",
+      "value-key": "[TEMPLATE]",
+      "value-choices": [
+        "MNI152_2009_template_SSW.nii.gz",
+        "TT_N27_SSW.nii.gz"
+      ],
+      "default-value": "MNI152_2009_template_SSW.nii.gz"
+    },
+    {
+      "id": "affine_cost",
+      "name": "Affine alignment cost",
+      "description": "lpa+ZZ is AFNI\u2019s default. lpa is a faster candidate when the input and template have similar contrast and good initial overlap. Review registration QC when using an alternate cost.",
+      "type": "String",
+      "value-key": "[AFFINE_COST]",
+      "value-choices": [
+        "lpa+ZZ",
+        "lpa",
+        "nmi"
+      ],
+      "default-value": "lpa+ZZ"
+    }
+  ],
+  "output-files": [
+    {
+      "id": "warps",
+      "name": "Anatomical preparation",
+      "description": "Skull-stripped anatomy, warped anatomy, affine and nonlinear transforms, and AFNI registration QC.",
+      "path-template": "[SUBJECT_ID].ssw"
+    },
+    {
+      "id": "log",
+      "name": "Anatomical processing log",
+      "description": "AFNI version and sswarper2 output.",
+      "path-template": "[SUBJECT_ID].ssw.log"
+    }
+  ],
+  "suggested-resources": {
+    "ram": 8
+  },
+  "custom": {
+    "cbrain:plugins-container-bindmount": "/afni-wrapper",
+    "cbrain:override-input-string-ruby-regex": {
+      "subject_id": "\\A[A-Za-z0-9][A-Za-z0-9_-]*\\z"
+    }
+  }
+}

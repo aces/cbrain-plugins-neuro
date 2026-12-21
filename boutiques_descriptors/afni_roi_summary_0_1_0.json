@@ -1,0 +1,39 @@
+{
+  "name": "AFNI ROI Summary",
+  "tool-version": "0.1.0",
+  "schema-version": "0.5",
+  "description": "Compute mean and voxel count for each nonzero integer label, per input volume.",
+  "command-line": "bash /afni-wrapper/afni_volume_qc.sh roi [VOLUME] [MASK]",
+  "container-image": {
+    "type": "singularity",
+    "index": "docker://",
+    "image": "afni/afni_docker_universal@sha256:f06bdaa433e84f66fc3aa65750f1ec7c2db065b5e9e0b59e6e920e066bdf8b9d"
+  },
+  "inputs": [
+    {
+      "id": "volume",
+      "name": "NIfTI volume",
+      "description": "One .nii or .nii.gz image.",
+      "type": "File",
+      "value-key": "[VOLUME]"
+    },
+    {
+      "id": "mask",
+      "name": "ROI label mask",
+      "description": "A 3D integer NIfTI label mask on the same grid as the image.",
+      "type": "File",
+      "value-key": "[MASK]"
+    }
+  ],
+  "output-files": [
+    {
+      "id": "report",
+      "name": "ROI summary table",
+      "description": "AFNI 3dROIstats output with ROI means and voxel counts.",
+      "path-template": "afni-roi-summary.tsv"
+    }
+  ],
+  "custom": {
+    "cbrain:plugins-container-bindmount": "/afni-wrapper"
+  }
+}
