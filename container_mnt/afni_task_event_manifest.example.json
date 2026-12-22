@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1",
+  "participant_id": "sub02",
+  "runs": [
+    {
+      "id": "r1",
+      "bold": "bold/run1.nii.gz"
+    },
+    {
+      "id": "r2",
+      "bold": "bold/run2.nii.gz"
+    }
+  ],
+  "anatomy": {
+    "native": "anat/skullstripped.nii.gz",
+    "preparation": "skull_stripped"
+  },
+  "normalization": {
+    "template_id": "MNI152_demo",
+    "template": "warp/template.nii.gz",
+    "warped_anatomy": "warp/anat_std.nii.gz",
+    "affine": "warp/anat.aff12.1D",
+    "nonlinear_warp": "warp/anat_WARP.nii.gz"
+  },
+  "timing": {
+    "cue": "timing/cue.1D",
+    "target": "timing/target.1D",
+    "response": "timing/response.1D"
+  },
+  "external_censor": {
+    "file": "censor.1D",
+    "origin": "acquired"
+  }
+}

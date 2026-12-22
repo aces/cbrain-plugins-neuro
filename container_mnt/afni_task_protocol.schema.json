@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AFNI task-fMRI study protocol (draft v0.1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "protocol_id",
+    "profile",
+    "template_id",
+    "template_sha256",
+    "discard_volumes_per_run",
+    "timing_origin",
+    "slice_timing",
+    "smoothing_fwhm_mm",
+    "censor",
+    "nuisance",
+    "fit",
+    "conditions",
+    "contrasts"
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_]{0,31}$"
+    },
+    "condition": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "basis",
+            "duration_seconds",
+            "timing_type"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "basis": {
+              "const": "BLOCK"
+            },
+            "duration_seconds": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "timing_type": {
+              "const": "times"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "basis",
+            "timing_type"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "basis": {
+              "const": "GAM"
+            },
+            "timing_type": {
+              "const": "times"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "basis",
+            "timing_type"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "basis": {
+              "const": "dmBLOCK"
+            },
+            "timing_type": {
+              "const": "AM1"
+            }
+          }
+        }
+      ]
+    },
+    "contrast": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "weights"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "weights": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "$ref": "#/$defs/id"
+          },
+          "additionalProperties": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "protocol_id": {
+      "$ref": "#/$defs/id"
+    },
+    "profile": {
+      "const": "prepared_standard"
+    },
+    "template_id": {
+      "$ref": "#/$defs/id"
+    },
+    "template_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "discard_volumes_per_run": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "timing_origin": {
+      "enum": [
+        "acquired",
+        "retained"
+      ]
+    },
+    "slice_timing": {
+      "enum": [
+        "header_to_tr_start",
+        "omit"
+      ]
+    },
+    "smoothing_fwhm_mm": {
+      "type": "number",
+      "minimum": 0
+    },
+    "censor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "motion_enorm_limit",
+        "outlier_fraction",
+        "external",
+        "previous_tr_on_motion"
+      ],
+      "properties": {
+        "motion_enorm_limit": {
+          "anyOf": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "outlier_fraction": {
+          "anyOf": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "external": {
+          "enum": [
+            "forbid",
+            "require"
+          ]
+        },
+        "previous_tr_on_motion": {
+          "type": "boolean"
+        }
+      }
+    },
+    "nuisance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "motion",
+        "motion_per_run",
+        "polort"
+      ],
+      "properties": {
+        "motion": {
+          "enum": [
+            "demean",
+            "demean_and_derivative"
+          ]
+        },
+        "motion_per_run": {
+          "type": "boolean"
+        },
+        "polort": {
+          "anyOf": [
+            {
+              "const": "auto"
+            },
+            {
+              "type": "integer",
+              "minimum": 0
+            }
+          ]
+        }
+      }
+    },
+    "fit": {
+      "const": "OLS"
+    },
+    "conditions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/condition"
+      }
+    },
+    "contrasts": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/$defs/contrast"
+      }
+    }
+  }
+}

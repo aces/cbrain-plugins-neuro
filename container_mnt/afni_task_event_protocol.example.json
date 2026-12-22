@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1",
+  "protocol_id": "event_demo",
+  "profile": "prepared_standard",
+  "template_id": "MNI152_demo",
+  "template_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "discard_volumes_per_run": 2,
+  "timing_origin": "acquired",
+  "slice_timing": "header_to_tr_start",
+  "smoothing_fwhm_mm": 4,
+  "censor": {
+    "motion_enorm_limit": 0.3,
+    "outlier_fraction": 0.05,
+    "external": "require",
+    "previous_tr_on_motion": true
+  },
+  "nuisance": {
+    "motion": "demean",
+    "motion_per_run": true,
+    "polort": "auto"
+  },
+  "fit": "OLS",
+  "conditions": [
+    {
+      "id": "cue",
+      "basis": "GAM",
+      "timing_type": "times"
+    },
+    {
+      "id": "target",
+      "basis": "GAM",
+      "timing_type": "times"
+    },
+    {
+      "id": "response",
+      "basis": "dmBLOCK",
+      "timing_type": "AM1"
+    }
+  ],
+  "contrasts": [
+    {
+      "id": "target_minus_cue",
+      "weights": {
+        "target": 1,
+        "cue": -1
+      }
+    },
+    {
+      "id": "response_effect",
+      "weights": {
+        "response": 1
+      }
+    }
+  ]
+}
